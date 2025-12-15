@@ -1,0 +1,53 @@
+[{
+  "_id": {
+    "$oid": "6924fa2472e0431712292f9b"
+  },
+  "numero_concessionnaire": "C001",
+  "marque": "Yamaha",
+  "modele": "MT-07",
+  "annee": 2022,
+  "dateMiseEnVente": "2025-01-05T00:00:00.000Z",
+  "disponible": true,
+  "prix": 8499,
+  "categories": [
+    "Naked",
+    "Street"
+  ],
+  "kilometrage": 12000,
+  "photo": "https://images.unsplash.com/photo-1683041194051-53771dee2db7?q=80&w=1331&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+},
+{
+  "_id": {
+    "$oid": "6924fa2472e0431712292f9c"
+  },
+  "numero_concessionnaire": "C002",
+  "marque": "Honda",
+  "modele": "CBR600RR",
+  "annee": 2021,
+  "dateMiseEnVente": "2025-02-10T00:00:00.000Z",
+  "disponible": true,
+  "prix": 10500,
+  "categories": [
+    "Sport"
+  ],
+  "kilometrage": 8000,
+  "photo": "https://images.unsplash.com/photo-1693522108924-58b38d8f0a00?q=80&w=735&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+},
+{
+  "_id": {
+    "$oid": "6924fa2472e0431712292f9d"
+  },
+  "numero_concessionnaire": "C003",
+  "marque": "Kawasaki",
+  "modele": "Ninja 400",
+  "annee": 2023,
+  "dateMiseEnVente": "2025-03-01T00:00:00.000Z",
+  "disponible": true,
+  "prix": 6999,
+  "categories": [
+    "Sport",
+    "Beginner"
+  ],
+  "kilometrage": 2300,
+  "photo": "https://cdn.powergo.ca/media/catalog/2022/41/22fe8cca680d4e8394c48f9f87313db3_1024x768_webp/kawasaki-ninja-400-gris-carbone-metallise-gris-carbone-metallise-mat-2023-0.webp"
+}]
