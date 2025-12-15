@@ -17,7 +17,7 @@ const apiRouter = Router();
 
 const tokenRouter = Router();
 
-tokenRouter.get(Paths.GenerateToken.Get, JetonRoute.generateToken);
+tokenRouter.post(Paths.GenerateToken.Get, JetonRoute.generateToken);
 
 apiRouter.use(Paths.GenerateToken.Base, tokenRouter);
 

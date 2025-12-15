@@ -18,7 +18,7 @@ import { IReq, IRes } from './common/types';
  * @param {IRes} res - La réponse du serveur
  */
 async function generateToken(req: IReq, res: IRes) {
-  console.log(req);
+  // console.log(req);
   const userLogin = req.body.userLogin as IUtilisateur;
   const token = await JetonService.generateToken(userLogin);
   return res.send({ token: token });
